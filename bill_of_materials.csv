@@ -1,0 +1,17 @@
+Component,Specification,Quantity,Estimated Price (BDT),Source,Notes
+TEC1-12710 Peltier Module,"12V, 10A max, 40x40mm",1,500-700,Dhaka/Chittagong electronics market,Main cooling element
+12V SLA Battery,"12V, 7.5Ah, sealed lead-acid",1,1200-1500,Local battery shop,Power source
+PWM DC Controller,"10A, 12V, adjustable duty cycle",1,200-350,Electronics market,Controls Peltier power
+Aluminum Heat Sink,"Large fin, >100cm² area",1,300-500,Electronics/hardware store,Hot side cooling
+Aluminum Plate/Block,"50x50mm min, 5-10mm thick",1,150-300,Hardware store,Cold side condensation plate
+12V DC Fan (80mm),"12V, 0.2-0.3A, 80mm",2,200-300 each,Electronics market,One for hot side, one for intake
+Thermal Paste,High conductivity (e.g. Arctic Silver),1,150-250,Electronics market,Peltier to heat sink interface
+Silicone Tubing,"Food-grade, 6-8mm ID",0.5m,50-100,Hardware store,Water outlet
+Collection Tray,"Food-grade plastic, ~500mL",1,50-150,Kitchen/hardware store,Water collection
+Toggle Switch,"SPST, 15A rated",1,30-80,Electronics market,Main power ON/OFF
+Automotive Fuse + Holder,"15A blade fuse",1,30-50,Auto parts shop,Overcurrent protection
+Wiring,"16 AWG, red & black",2m each,50-100,Electronics market,Peltier current path
+Waterproof Enclosure,"Plastic, min 20x15x10cm",1,200-400,Electronics market,Houses all electronics
+Thermal Epoxy or Clamps,,1,50-150,Electronics market,Securing Peltier assembly
+DHT22 Sensor (optional),"Temperature + Humidity",1,150-250,Electronics market,Optional monitoring
+Arduino Nano (optional),,1,250-400,Electronics market,Optional auto PWM control
